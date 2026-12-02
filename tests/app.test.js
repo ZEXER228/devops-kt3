@@ -10,7 +10,7 @@ describe('KT3 App', () => {
         const response = await request(app).get('/');
 
         expect(response.statusCode).toBe(200);
-        expect(response.text).toBe('KT3 App');
+        expect(response.text).toBe('BROKEN TEST');
     });
 
     test('GET /health returns ok status', async () => {
